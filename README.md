@@ -1,3 +1,5 @@
+Reconstruction of spontaneous neural activity from the low-dimensional dynamics of the v1 neurons using deep learning models:
+
 Understanding and predicting neural activity is a crucial aspect of neuroscience and data science.
 Computation in neural networks has been hypothesized to occur at the level of low-dimensional latent dynamics, both in artificial systems and in the brain.
 However, large-scale mouse brain recordings show high-dimensional neuronal activity, which contradicts this. 
